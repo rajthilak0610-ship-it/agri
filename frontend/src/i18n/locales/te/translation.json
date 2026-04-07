@@ -1,0 +1,37 @@
+{
+  "welcome": "పొలంకి తిరిగి స్వాగతం!",
+  "appTitle": "agriSakha AI",
+  "appSubtitle": "మీ AI ఆధారిత వ్యవసాయ సహాయకుడు",
+  "language": "భాష",
+  "english": "English",
+  "tamil": "தமிழ்",
+  "hindi": "हिन्दी",
+  "telugu": "తెలుగు",
+  "navigation": {
+    "dashboard": "డాష్‌బోర్డ్",
+    "soilAnalysis": "మట్టి విశ్లేషణ",
+    "cropRecommendation": "పంట సిఫారసు",
+    "timeline": "పంట టైమ్‌లైన్",
+    "disease": "వ్యాధి గుర్తింపు",
+    "knowledgeCenter": "జ్ఞాన కేంద్రం",
+    "assistant": "AI సహాయకుడు"
+  },
+  "aiChat": {
+    "title": "AI వ్యవసాయ సహాయకుడు",
+    "greeting": "హాయ్! పంటలు, మట్టి, వ్యాధులు మరియు వ్యవసాయ చిట్కాలలో మీకు సహాయం చేస్తాను.",
+    "askSubtitle": "పంటలు, మట్టి, వ్యాధుల గురించి అడగండి",
+    "listening": "వినుతున్నాను...",
+    "speaking": "మాట్లాడుతున్నాను...",
+    "thinking": "ఆలోచిస్తున్నాను...",
+    "placeholder": "సందేశం టైప్ చేయండి...",
+    "error": "AIతో కమ్యూనికేషన్‌లో తప్పింది.",
+    "connectionError": "ఏదో తప్పింది. కనెక్షన్ చెక్ చేయండి.",
+    "backendError": "బ్యాకెండ్ కి కనెక్ట్ కాలేదు."
+  },
+  "voice": {
+    "languageAndVoice": "భాష మరియు వాయిస్",
+    "voiceSpeed": "వాయిస్ వేగం",
+    "voiceVolume": "వాయిస్ గాఢత"
+  },
+  "messages": {}
+}

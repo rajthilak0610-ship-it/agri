@@ -1,0 +1,67 @@
+{
+  "common": {
+    "appTitle": "AgriAI",
+    "appSubtitle": "உங்கள் AI விவசாய உதவியாளர்",
+    "back": "திரும்பு",
+    "close": "மூடு",
+    "loading": "ஏற்றுகிறது...",
+    "error": "பிழை",
+    "language": "மொழி",
+    "english": "ஆங்கிலம்",
+    "tamil": "தமிழ்",
+    "hindi": "இந்தி",
+    "malayalam": "മലയാളം"
+  },
+  "navigation": {
+    "dashboard": "பண்ணை டாஷ்போர்டு",
+    "soilAnalysis": "மண் பகுப்பாய்வு",
+    "cropRecommendation": "பயிர் பரிந்துரை",
+    "timeline": "பயிர் காலவரிசை",
+    "disease": "நோய் கண்டறிதல்",
+    "knowledgeCenter": "அறிவு மையம்",
+    "assistant": "AI உதவியாளர்"
+  },
+  "dashboard": {
+    "welcome": "வரவேற்கிறோம்",
+    "welcomeMessage": "வரவேற்கிறோம். உங்கள் பண்ணை அமைப்பு தயாராக உள்ளது."
+  },
+  "soilAnalysis": {
+    "eyebrow": "மண் பகுப்பாய்வு",
+    "heroTitle": "மண் நுண்ணறிவு பணிப்பலகை",
+    "heroDesc": "அறிக்கையை பதிவேற்றி எளிய வழிகாட்டலைப் பெறுங்கள்.",
+    "healthGauge": "மண் ஆரோக்கிய மதிப்பெண்",
+    "healthyBalance": "சீரான நிலை",
+    "gaugeDesc": "இந்த நிலத்திற்கு பரிந்துரைக்கப்பட்ட சமநிலை நல்லுள்ளது.",
+    "uploadTitle": "மண் அறிக்கையை பதிவேற்றுக",
+    "uploadDesc": "AI உங்கள் மண் தரவை புரிந்துகொண்டு முடிவு வழங்கும்.",
+    "uploadHelper": "படம் அல்லது PDF ஆதரவு",
+    "startScan": "மண் ஸ்கேன் தொடங்கு",
+    "processingDetail": "மண் தரவை செயலாக்குகிறது...",
+    "explanationEyebrow": "AI விளக்கம்",
+    "explanationTitle": "மண் தரவு விளக்கம்",
+    "explanationDesc": "எந்த நடவடிக்கை எடுக்க வேண்டும் என்பதை தெளிவாக கூறுகிறது.",
+    "phZoneTitle": "pH நிலை",
+    "phZoneDesc": "pH ஏற்ற வரம்பில் உள்ளது.",
+    "moistureTitle": "ஈரப்பத நிலை",
+    "moistureDesc": "நீர் தாங்கும் திறன் மேம்பட்டுள்ளது.",
+    "phosphorusTitle": "பாஸ்பரஸ் நிலை",
+    "phosphorusDesc": "நடவு முன் குறைந்த திருத்தம் பரிந்துரைக்கப்படுகிறது.",
+    "nutrientEyebrow": "சத்து நிலை",
+    "nutrientTitle": "சத்து அட்டைகள்",
+    "nutrientDesc": "சத்துக்களின் நிலை எளிய காட்சியில்.",
+    "nextActionEyebrow": "அடுத்து",
+    "nextActionTitle": "பயிர் பரிந்துரைக்கு செல்லலாம்",
+    "continueCrop": "பயிர் பரிந்துரைக்கு செல்லுங்கள்",
+    "nutrients": {
+      "nitrogen": { "label": "நைட்ரஜன்", "desc": "இலை வளர்ச்சிக்கு உதவும்." },
+      "phosphorus": { "label": "பாஸ்பரஸ்", "desc": "வேர் வளர்ச்சிக்கு முக்கியம்." },
+      "potassium": { "label": "பொட்டாசியம்", "desc": "வளர்ச்சி மற்றும் உறுதித்தன்மைக்கு உதவும்." }
+    }
+  },
+  "recommendation": {
+    "bestFitCrops": "சிறந்த பொருத்தமான பயிர்கள்"
+  },
+  "ai": {
+    "thinking": "AI சிந்திக்கிறது..."
+  }
+}

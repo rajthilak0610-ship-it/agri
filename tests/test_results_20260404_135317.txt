@@ -1,0 +1,26 @@
+AgriClaim AI - Test Results
+Timestamp: 2026-04-04 13:53:17.305328
+Passed: 20
+Failed: 0
+
+Details:
+('PASS', 'Backend Health Check')
+('PASS', 'AI Service Health Check')
+('PASS', 'Crop Recommendation')
+('PASS', 'Crop Confidence Range')
+('PASS', 'Fertilizer Planning')
+('PASS', 'Fertilizer Plan Fields')
+('PASS', 'Lifecycle Generation')
+('PASS', 'Lifecycle Timeline Structure')
+('PASS', 'Weather Service')
+('PASS', 'Assistant Chat')
+('PASS', 'Language Detection')
+('PASS', 'Multilingual (Tamil)')
+('PASS', 'Multilingual (Hindi)')
+('PASS', 'Multilingual (English)')
+('PASS', 'Dashboard Overview')
+('PASS', 'Dashboard Notifications')
+('PASS', 'Dashboard Weather')
+('PASS', 'Dashboard Tasks')
+('PASS', 'Automation Status')
+('PASS', 'Notifications')

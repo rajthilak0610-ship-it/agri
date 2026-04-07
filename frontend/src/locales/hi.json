@@ -1,0 +1,67 @@
+{
+  "common": {
+    "appTitle": "AgriAI",
+    "appSubtitle": "आपका AI कृषि सहायक",
+    "back": "वापस",
+    "close": "बंद करें",
+    "loading": "लोड हो रहा है...",
+    "error": "त्रुटि",
+    "language": "भाषा",
+    "english": "अंग्रेज़ी",
+    "tamil": "तमिल",
+    "hindi": "हिंदी",
+    "malayalam": "मलयालम"
+  },
+  "navigation": {
+    "dashboard": "फार्म डैशबोर्ड",
+    "soilAnalysis": "मिट्टी विश्लेषण",
+    "cropRecommendation": "फसल सिफारिश",
+    "timeline": "फसल टाइमलाइन",
+    "disease": "रोग पहचान",
+    "knowledgeCenter": "ज्ञान केंद्र",
+    "assistant": "AI सहायक"
+  },
+  "dashboard": {
+    "welcome": "स्वागत है",
+    "welcomeMessage": "स्वागत है। आपका फार्म सिस्टम तैयार है।"
+  },
+  "soilAnalysis": {
+    "eyebrow": "मिट्टी विश्लेषण",
+    "heroTitle": "मिट्टी इंटेलिजेंस कार्यक्षेत्र",
+    "heroDesc": "रिपोर्ट अपलोड करें और आसान सुझाव पाएं।",
+    "healthGauge": "मिट्टी स्वास्थ्य स्कोर",
+    "healthyBalance": "संतुलित स्थिति",
+    "gaugeDesc": "इस खेत के लिए संतुलन उपयुक्त है।",
+    "uploadTitle": "मिट्टी रिपोर्ट अपलोड करें",
+    "uploadDesc": "AI आपकी मिट्टी का डेटा पढ़कर निर्णय देगा।",
+    "uploadHelper": "इमेज या PDF समर्थित",
+    "startScan": "मिट्टी स्कैन शुरू करें",
+    "processingDetail": "मिट्टी डेटा प्रोसेस हो रहा है...",
+    "explanationEyebrow": "AI व्याख्या",
+    "explanationTitle": "मिट्टी डेटा का अर्थ",
+    "explanationDesc": "क्या करना है यह स्पष्ट रूप से बताता है।",
+    "phZoneTitle": "pH स्तर",
+    "phZoneDesc": "pH सुरक्षित सीमा में है।",
+    "moistureTitle": "नमी स्तर",
+    "moistureDesc": "पानी रोकने की क्षमता अच्छी है।",
+    "phosphorusTitle": "फॉस्फोरस स्तर",
+    "phosphorusDesc": "बुवाई से पहले हल्का सुधार करें।",
+    "nutrientEyebrow": "पोषक तत्व",
+    "nutrientTitle": "पोषक कार्ड",
+    "nutrientDesc": "पोषक स्थिति सरल दृश्य में।",
+    "nextActionEyebrow": "अगला कदम",
+    "nextActionTitle": "फसल सिफारिश की ओर बढ़ें",
+    "continueCrop": "फसल सिफारिश जारी रखें",
+    "nutrients": {
+      "nitrogen": { "label": "नाइट्रोजन", "desc": "पत्तियों की वृद्धि में सहायक।" },
+      "phosphorus": { "label": "फॉस्फोरस", "desc": "जड़ों की मजबूती के लिए आवश्यक।" },
+      "potassium": { "label": "पोटैशियम", "desc": "विकास और सहनशीलता में सहायक।" }
+    }
+  },
+  "recommendation": {
+    "bestFitCrops": "सबसे उपयुक्त फसलें"
+  },
+  "ai": {
+    "thinking": "AI सोच रहा है..."
+  }
+}

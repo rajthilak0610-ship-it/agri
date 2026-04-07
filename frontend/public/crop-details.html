@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crop Intelligence</title>
+    <link rel="stylesheet" href="/css/crop-details.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero card">
+        <p class="eyebrow">Crop Intelligence System</p>
+        <h1 id="cropName">Crop Name</h1>
+        <p id="cropScientific" class="scientific">Scientific name</p>
+        <p class="revenue">Expected Revenue: <span id="cropRevenue">--</span></p>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>Growth Timeline</h2>
+          <p id="currentStageLine">Day 1 - Planting Stage</p>
+        </div>
+        <div class="progress-track">
+          <div id="timelineProgress" class="progress-bar"></div>
+        </div>
+        <div id="stageSteps" class="stage-steps"></div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <div class="section-header">
+            <h2>AI Daily Task Engine</h2>
+          </div>
+          <div id="taskList" class="task-list"></div>
+        </div>
+
+        <div class="card">
+          <div class="section-header">
+            <h2>AI Insights Panel</h2>
+            <span id="aiConfidence" class="chip">AI Confidence Score: 85%</span>
+          </div>
+          <div id="insightList" class="insight-list"></div>
+        </div>
+      </section>
+
+      <section class="grid-two">
+        <div class="card">
+          <div class="section-header">
+            <h2>Image Analysis</h2>
+          </div>
+          <label class="upload-label">
+            <input id="leafUpload" type="file" accept="image/*" />
+            <span class="upload-icon">📷</span>
+            <span>Upload leaf image</span>
+          </label>
+          <div id="imageResult" class="image-result">No image analyzed yet.</div>
+        </div>
+
+        <div class="card">
+          <div class="section-header">
+            <h2>Smart Recommendations</h2>
+          </div>
+          <div id="recommendationList" class="recommendation-list"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="/js/crop-intelligence.js"></script>
+  </body>
+  </html>
+

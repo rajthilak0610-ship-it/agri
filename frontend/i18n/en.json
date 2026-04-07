@@ -1,0 +1,9 @@
+{
+  "welcome": "Welcome to Smart Agriculture Assistant",
+  "analyzeCrop": "Analyze Crop",
+  "chatPlaceholder": "Ask about crops, weather, or diseases",
+  "upload": "Upload Image",
+  "generateTimeline": "Generate Timeline",
+  "warning": "Warning",
+  "dashboard": "Dashboard"
+}

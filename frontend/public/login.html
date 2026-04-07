@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Farmer Login – AgriSakha AI</title>
+  <meta name="description" content="Login to AgriSakha AI – the intelligent agriculture platform for Indian farmers." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ─── CSS Reset & Variables ─── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green-dark:   #064e3b;
+      --green-mid:    #065f46;
+      --green-light:  #10b981;
+      --green-glow:   #6ee7b7;
+      --amber:        #f59e0b;
+      --amber-light:  #fde68a;
+      --white:        #ffffff;
+      --off-white:    #f0fdf4;
+      --text-main:    #1a2e20;
+      --text-sub:     #4b7a5e;
+      --border:       rgba(16,185,129,0.25);
+      --card-bg:      rgba(255,255,255,0.72);
+      --radius:       16px;
+      --shadow:       0 24px 64px rgba(6,78,59,0.18);
+      --transition:   0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html, body {
+      min-height: 100%;
+      font-family: 'Inter', sans-serif;
+      background: var(--off-white);
+      color: var(--text-main);
+    }
+
+    /* ─── Animated Background ─── */
+    body {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 24px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 20% 10%, rgba(16,185,129,0.18) 0%, transparent 60%),
+        radial-gradient(ellipse 60% 40% at 85% 80%, rgba(245,158,11,0.12) 0%, transparent 55%),
+        linear-gradient(160deg, #e8faf2 0%, #f0fdf4 50%, #fffbeb 100%);
+      z-index: -1;
+    }
+
+    /* Floating orbs */
+    .orb {
+      position: fixed;
+      border-radius: 50%;
+      filter: blur(60px);
+      opacity: 0.35;
+      animation: float 8s ease-in-out infinite;
+      z-index: -1;
+      pointer-events: none;
+    }
+    .orb-1 { width: 320px; height: 320px; background: #10b981; top: -80px; left: -80px; animation-delay: 0s; }
+    .orb-2 { width: 240px; height: 240px; background: #f59e0b; bottom: -60px; right: -60px; animation-delay: 3s; }
+    .orb-3 { width: 180px; height: 180px; background: #6ee7b7; top: 50%; right: 10%; animation-delay: 5s; }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50%       { transform: translateY(-24px) scale(1.04); }
+    }
+
+    /* ─── Card ─── */
+    .card {
+      width: 100%;
+      max-width: 480px;
+      background: var(--card-bg);
+      backdrop-filter: blur(20px) saturate(1.6);
+      -webkit-backdrop-filter: blur(20px) saturate(1.6);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 48px 40px 44px;
+      position: relative;
+      animation: slideUp 0.55s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    /* ─── Logo / Header ─── */
+    .logo-area {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .logo-icon {
+      width: 72px;
+      height: 72px;
+      background: linear-gradient(135deg, var(--green-mid), var(--green-light));
+      border-radius: 20px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(16,185,129,0.35);
+      animation: pulse-glow 3s ease-in-out infinite;
+    }
+
+    @keyframes pulse-glow {
+      0%, 100% { box-shadow: 0 8px 24px rgba(16,185,129,0.35); }
+      50%       { box-shadow: 0 8px 36px rgba(16,185,129,0.55); }
+    }
+
+    .logo-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 26px;
+      font-weight: 800;
+      background: linear-gradient(135deg, var(--green-dark), var(--green-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      letter-spacing: -0.5px;
+    }
+
+    .logo-sub {
+      font-size: 14px;
+      color: var(--text-sub);
+      margin-top: 6px;
+      font-weight: 400;
+    }
+
+    /* ─── Form ─── */
+    .form-group {
+      margin-bottom: 22px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-sub);
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .input-wrap {
+      position: relative;
+    }
+
+    .input-icon {
+      position: absolute;
+      left: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 18px;
+      pointer-events: none;
+      line-height: 1;
+    }
+
+    input[type="text"],
+    input[type="tel"] {
+      width: 100%;
+      padding: 13px 14px 13px 44px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      font-size: 15px;
+      font-family: 'Inter', sans-serif;
+      background: rgba(255,255,255,0.85);
+      color: var(--text-main);
+      outline: none;
+      transition: border-color var(--transition), box-shadow var(--transition), background var(--transition);
+    }
+
+    input:focus {
+      border-color: var(--green-light);
+      box-shadow: 0 0 0 3px rgba(16,185,129,0.15);
+      background: #ffffff;
+    }
+
+    input.error {
+      border-color: #ef4444;
+      box-shadow: 0 0 0 3px rgba(239,68,68,0.12);
+    }
+
+    .err-msg {
+      font-size: 12px;
+      color: #ef4444;
+      margin-top: 6px;
+      display: none;
+      font-weight: 500;
+    }
+    .err-msg.visible { display: block; animation: shake 0.3s ease; }
+
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      25%       { transform: translateX(-4px); }
+      75%       { transform: translateX(4px); }
+    }
+
+    /* ─── Location Box ─── */
+    .location-box {
+      background: rgba(16,185,129,0.06);
+      border: 1.5px dashed var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-height: 56px;
+      transition: border-color var(--transition), background var(--transition);
+    }
+
+    .location-box.located {
+      border-style: solid;
+      border-color: var(--green-light);
+      background: rgba(16,185,129,0.09);
+    }
+
+    .loc-icon { font-size: 22px; flex-shrink: 0; }
+
+    #loc-text {
+      font-size: 13px;
+      color: var(--text-sub);
+      flex: 1;
+      line-height: 1.5;
+    }
+
+    #loc-text.found { color: var(--green-dark); font-weight: 500; }
+
+    /* ─── Buttons ─── */
+    .btn {
+      width: 100%;
+      padding: 14px;
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+      position: relative;
+      overflow: hidden;
+      letter-spacing: 0.2px;
+    }
+
+    .btn::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0);
+      transition: background 0.2s;
+    }
+
+    .btn:hover::after  { background: rgba(255,255,255,0.1); }
+    .btn:active        { transform: scale(0.98); }
+    .btn:hover         { transform: translateY(-2px); }
+    .btn:disabled      { opacity: 0.55; cursor: not-allowed; transform: none; }
+
+    /* Outline (Get Location) */
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--green-light);
+      color: var(--green-mid);
+      margin-bottom: 14px;
+    }
+    .btn-outline:hover { box-shadow: 0 6px 20px rgba(16,185,129,0.2); background: rgba(16,185,129,0.06); }
+
+    /* Primary (Login) */
+    .btn-primary {
+      background: linear-gradient(135deg, var(--green-mid) 0%, var(--green-light) 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 20px rgba(16,185,129,0.3);
+    }
+    .btn-primary:hover { box-shadow: 0 10px 28px rgba(16,185,129,0.45); }
+
+    /* Spinner */
+    .spinner {
+      width: 18px; height: 18px;
+      border: 2.5px solid rgba(255,255,255,0.3);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.75s linear infinite;
+      display: none;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ─── Toast ─── */
+    #toast {
+      position: fixed;
+      bottom: 32px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      padding: 12px 24px;
+      border-radius: 50px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: #fff;
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.3s;
+      white-space: nowrap;
+    }
+    #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    #toast.success { background: linear-gradient(135deg,#065f46,#10b981); }
+    #toast.error   { background: linear-gradient(135deg,#991b1b,#ef4444); }
+    #toast.info    { background: linear-gradient(135deg,#1e3a5f,#3b82f6); }
+
+    /* ─── Divider ─── */
+    .divider { height: 1px; background: var(--border); margin: 8px 0 20px; }
+
+    /* ─── Responsive ─── */
+    @media (max-width: 520px) {
+      .card { padding: 36px 24px 32px; }
+      .logo-title { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Floating background orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Login Card -->
+  <div class="card" role="main">
+
+    <!-- Header / Branding -->
+    <div class="logo-area">
+      <div class="logo-icon">🌾</div>
+      <div class="logo-title">AgriSakha AI</div>
+      <div class="logo-sub">Farmer Portal – Sign In to Continue</div>
+    </div>
+
+    <!-- Form -->
+    <form id="loginForm" novalidate>
+
+      <!-- Farmer Name -->
+      <div class="form-group">
+        <label for="farmerName">Farmer Name</label>
+        <div class="input-wrap">
+          <span class="input-icon">👤</span>
+          <input
+            type="text"
+            id="farmerName"
+            name="farmerName"
+            placeholder="Enter your full name"
+            autocomplete="name"
+            maxlength="80"
+          />
+        </div>
+        <div class="err-msg" id="nameErr">Please enter your name.</div>
+      </div>
+
+      <!-- Phone Number -->
+      <div class="form-group">
+        <label for="phoneNum">Phone Number</label>
+        <div class="input-wrap">
+          <span class="input-icon">📱</span>
+          <input
+            type="tel"
+            id="phoneNum"
+            name="phoneNum"
+            placeholder="10-digit mobile number"
+            maxlength="10"
+            pattern="[0-9]{10}"
+            autocomplete="tel"
+            inputmode="numeric"
+          />
+        </div>
+        <div class="err-msg" id="phoneErr">Enter a valid 10-digit phone number.</div>
+      </div>
+
+      <div class="divider"></div>
+
+      <!-- Location Display -->
+      <label>Your Location</label>
+      <div class="location-box" id="locationBox" aria-live="polite">
+        <span class="loc-icon">📍</span>
+        <span id="loc-text">Location not yet fetched. Click "Get Location" below.</span>
+      </div>
+
+      <!-- Get Location Button -->
+      <button
+        type="button"
+        class="btn btn-outline"
+        id="getLocBtn"
+        aria-label="Get my current location"
+      >
+        📡 &nbsp;Get Location
+      </button>
+
+      <!-- Login Button -->
+      <button
+        type="submit"
+        class="btn btn-primary"
+        id="loginBtn"
+        aria-label="Login and continue to dashboard"
+      >
+        <div class="spinner" id="loginSpinner"></div>
+        <span id="loginBtnText">🚜 &nbsp;Login / Continue</span>
+      </button>
+
+    </form>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="alert" aria-live="polite"></div>
+
+  <script>
+    /**
+     * ═══════════════════════════════════════════════
+     *  AgriClaim AI – Farmer Login Logic
+     *  Pure Vanilla JS | No frameworks
+     * ═══════════════════════════════════════════════
+     */
+
+    // ─── State ───────────────────────────────────────
+    const state = {
+      lat: null,
+      lon: null,
+      locationFetched: false,
+    };
+
+    // ─── DOM References ───────────────────────────────
+    const form        = document.getElementById('loginForm');
+    const nameInput   = document.getElementById('farmerName');
+    const phoneInput  = document.getElementById('phoneNum');
+    const getLocBtn   = document.getElementById('getLocBtn');
+    const loginBtn    = document.getElementById('loginBtn');
+    const loginSpinner = document.getElementById('loginSpinner');
+    const loginBtnText = document.getElementById('loginBtnText');
+    const locText     = document.getElementById('loc-text');
+    const locationBox = document.getElementById('locationBox');
+    const nameErr     = document.getElementById('nameErr');
+    const phoneErr    = document.getElementById('phoneErr');
+
+    // ─── Toast Helper ─────────────────────────────────
+    let toastTimer;
+    function showToast(msg, type = 'info', duration = 3200) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.className = `show ${type}`;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.className = '';
+      }, duration);
+    }
+
+    // ─── Validation Helpers ───────────────────────────
+    function validateName() {
+      const val = nameInput.value.trim();
+      if (!val) {
+        nameInput.classList.add('error');
+        nameErr.classList.add('visible');
+        return false;
+      }
+      nameInput.classList.remove('error');
+      nameErr.classList.remove('visible');
+      return true;
+    }
+
+    function validatePhone() {
+      const val = phoneInput.value.trim();
+      const re  = /^[6-9]\d{9}$/;   // Indian mobile: starts with 6-9, 10 digits
+      if (!re.test(val)) {
+        phoneInput.classList.add('error');
+        phoneErr.classList.add('visible');
+        return false;
+      }
+      phoneInput.classList.remove('error');
+      phoneErr.classList.remove('visible');
+      return true;
+    }
+
+    // Clear errors on input
+    nameInput.addEventListener('input', () => {
+      nameInput.classList.remove('error');
+      nameErr.classList.remove('visible');
+    });
+
+    phoneInput.addEventListener('input', () => {
+      // Allow only digits
+      phoneInput.value = phoneInput.value.replace(/\D/g, '');
+      phoneInput.classList.remove('error');
+      phoneErr.classList.remove('visible');
+    });
+
+    // ─── Geolocation ──────────────────────────────────
+    function fetchLocation() {
+      return new Promise((resolve, reject) => {
+        if (!navigator.geolocation) {
+          reject(new Error('Geolocation is not supported by your browser.'));
+          return;
+        }
+
+        locText.textContent  = '⏳ Detecting your location…';
+        locText.classList.remove('found');
+        locationBox.classList.remove('located');
+        getLocBtn.disabled   = true;
+        getLocBtn.textContent = '⏳  Fetching…';
+
+        navigator.geolocation.getCurrentPosition(
+          (pos) => {
+            state.lat = pos.coords.latitude.toFixed(6);
+            state.lon = pos.coords.longitude.toFixed(6);
+            state.locationFetched = true;
+
+            // Update UI
+            locText.textContent = `✅ Lat: ${state.lat}  |  Lon: ${state.lon}`;
+            locText.classList.add('found');
+            locationBox.classList.add('located');
+
+            getLocBtn.disabled   = false;
+            getLocBtn.innerHTML  = '✅ &nbsp;Location Captured';
+            showToast('📍 Location captured successfully!', 'success');
+            resolve({ lat: state.lat, lon: state.lon });
+          },
+          (err) => {
+            getLocBtn.disabled   = false;
+            getLocBtn.innerHTML  = '📡 &nbsp;Get Location';
+            locText.textContent  = '⚠️ Could not fetch location. Please try again.';
+            locText.classList.remove('found');
+            reject(err);
+          },
+          { enableHighAccuracy: true, timeout: 12000, maximumAge: 60000 }
+        );
+      });
+    }
+
+    // "Get Location" button click
+    getLocBtn.addEventListener('click', async () => {
+      try {
+        await fetchLocation();
+      } catch (e) {
+        showToast('❌ ' + (e.message || 'Unable to get location.'), 'error');
+      }
+    });
+
+    // ─── Auto-try location on page load (silent) ──────
+    window.addEventListener('load', () => {
+      if (navigator.geolocation) {
+        navigator.permissions?.query({ name: 'geolocation' }).then((result) => {
+          if (result.state === 'granted') {
+            fetchLocation().catch(() => {});
+          }
+        }).catch(() => {
+          // Permissions API not available – skip silent fetch
+        });
+      }
+    });
+
+    // ─── Form Submit (Login) ───────────────────────────
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const nameOk  = validateName();
+      const phoneOk = validatePhone();
+
+      if (!nameOk || !phoneOk) {
+        showToast('⚠️ Please fix the errors above.', 'error');
+        return;
+      }
+
+      // Show spinner
+      loginSpinner.style.display = 'block';
+      loginBtnText.textContent   = 'Please wait…';
+      loginBtn.disabled          = true;
+
+      try {
+        // If location not yet fetched, attempt now
+        if (!state.locationFetched) {
+          showToast('📡 Fetching your location…', 'info', 8000);
+          try {
+            await fetchLocation();
+          } catch {
+            // Location failed – store null values but continue
+            state.lat = null;
+            state.lon = null;
+            showToast('⚠️ Location unavailable. Continuing without it…', 'error', 3000);
+            await new Promise(r => setTimeout(r, 1200)); // brief pause for UX
+          }
+        }
+
+        // Build farmer data object in the exact format the React app (UserContext) expects
+        const agriUser = {
+          id:                  `user_${Date.now()}`,
+          name:                nameInput.value.trim(),
+          phone:               phoneInput.value.trim(),
+          farming_experience:  'experienced',
+          latitude:            state.lat ? parseFloat(state.lat) : null,
+          longitude:           state.lon ? parseFloat(state.lon) : null,
+          location_name:       'Farm Location',
+          isAuthenticated:     true,
+          createdAt:           new Date().toISOString(),
+        };
+
+        // Write keys that UserContext.jsx reads on startup
+        localStorage.setItem('agri-user',  JSON.stringify(agriUser));
+        localStorage.setItem('agri-token', `token_${Date.now()}`);
+
+        // Also keep farmerData for any legacy references
+        localStorage.setItem('farmerData', JSON.stringify({
+          name: agriUser.name,
+          phone: agriUser.phone,
+          location: { lat: state.lat, lon: state.lon },
+          loginTime: agriUser.createdAt,
+        }));
+
+        showToast('✅ Login successful! Redirecting to dashboard…', 'success', 2500);
+
+        // Redirect to the React app root (FarmDashboard)
+        setTimeout(() => {
+          // Go up one level from /public/ to the Vite root served at /
+          window.location.href = '/';
+        }, 900);
+
+      } catch (err) {
+        loginSpinner.style.display = 'none';
+        loginBtnText.textContent   = '🚜 \u00a0Login / Continue';
+        loginBtn.disabled          = false;
+        showToast('❌ Something went wrong. Try again.', 'error');
+      }
+    });
+
+    // ─── If already authenticated, skip straight to the React dashboard ─
+    (function checkExistingSession() {
+      try {
+        // Check the React app's primary auth key
+        const agriUser = JSON.parse(localStorage.getItem('agri-user') || 'null');
+        const agriToken = localStorage.getItem('agri-token');
+
+        if (agriUser && agriUser.isAuthenticated && agriToken) {
+          // Already logged in → go straight to the React dashboard
+          window.location.replace('/');
+          return;
+        }
+
+        // Not logged in – pre-fill if legacy farmerData exists
+        const legacy = JSON.parse(localStorage.getItem('farmerData') || 'null');
+        if (legacy && legacy.name && legacy.phone) {
+          nameInput.value  = legacy.name;
+          phoneInput.value = legacy.phone;
+          if (legacy.location?.lat && legacy.location?.lon) {
+            state.lat = legacy.location.lat;
+            state.lon = legacy.location.lon;
+            state.locationFetched = true;
+            locText.textContent = `✅ Lat: ${state.lat}  |  Lon: ${state.lon}`;
+            locText.classList.add('found');
+            locationBox.classList.add('located');
+            getLocBtn.innerHTML = '✅ &nbsp;Location Captured';
+          }
+        }
+      } catch {
+        /* ignore malformed data */
+      }
+    })();
+  </script>
+</body>
+</html>

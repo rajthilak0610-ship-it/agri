@@ -1,0 +1,216 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "SF Pro Display", "Avenir Next", "Segoe UI", sans-serif;
+  background: linear-gradient(180deg, #f7faf7 0%, #eff4ef 100%);
+  color: #14312b;
+}
+
+.page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px 14px 32px;
+  display: grid;
+  gap: 14px;
+}
+
+.card {
+  border-radius: 20px;
+  border: 1px solid #dfe8e1;
+  background: #ffffff;
+  padding: 16px;
+  box-shadow: 0 12px 28px rgba(20, 49, 43, 0.06);
+}
+
+.hero {
+  background: linear-gradient(140deg, #ffffff 0%, #f7fbf8 60%, #eef5f0 100%);
+}
+
+.eyebrow {
+  margin: 0;
+  color: #5f7771;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 8px 0 0;
+  font-size: 30px;
+  line-height: 1.15;
+}
+
+.scientific {
+  margin: 4px 0 0;
+  font-style: italic;
+  color: #5f7771;
+}
+
+.revenue {
+  margin: 8px 0 0;
+  font-size: 17px;
+  font-weight: 600;
+  color: #1e6453;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+#currentStageLine {
+  margin: 0;
+  font-weight: 600;
+  color: #365c53;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: #e6eee8;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #2d7a3a, #5f99cc);
+  transition: width 500ms ease;
+}
+
+.stage-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  border: 1px solid #d6e3da;
+  background: #f2f7f3;
+  color: #2f4d45;
+  padding: 6px 10px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.grid-two {
+  display: grid;
+  gap: 14px;
+}
+
+.task-list,
+.insight-list,
+.recommendation-list {
+  display: grid;
+  gap: 8px;
+}
+
+.item {
+  border-radius: 12px;
+  border: 1px solid #e3ece5;
+  padding: 10px 12px;
+  background: #f9fcfa;
+}
+
+.item-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.title {
+  font-weight: 600;
+}
+
+.meta {
+  font-size: 12px;
+  color: #5f7771;
+}
+
+.tag {
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.high {
+  color: #9f332a;
+  background: #fdeceb;
+}
+
+.medium {
+  color: #a46a1f;
+  background: #fff5e8;
+}
+
+.low {
+  color: #22633f;
+  background: #eaf8ef;
+}
+
+.running {
+  color: #2a5f87;
+  background: #eaf4fb;
+}
+
+.pending {
+  color: #7e6e23;
+  background: #f9f4d9;
+}
+
+.upload-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px dashed #bfd3c6;
+  border-radius: 12px;
+  padding: 10px 12px;
+  cursor: pointer;
+  background: #f8fcf9;
+  font-weight: 600;
+  color: #365c53;
+}
+
+.upload-label input {
+  display: none;
+}
+
+.upload-icon {
+  font-size: 18px;
+}
+
+.image-result {
+  margin-top: 10px;
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #f9fcfa;
+  border: 1px solid #e3ece5;
+  color: #365c53;
+}
+
+@media (min-width: 860px) {
+  .grid-two {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+

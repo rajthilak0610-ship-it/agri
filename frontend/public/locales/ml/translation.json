@@ -1,0 +1,67 @@
+{
+  "common": {
+    "appTitle": "AgriAI",
+    "appSubtitle": "നിങ്ങളുടെ AI കാർഷിക സഹായി",
+    "back": "തിരികെ",
+    "close": "അടയ്ക്കുക",
+    "loading": "ലോഡുചെയ്യുന്നു...",
+    "error": "പിശക്",
+    "language": "ഭാഷ",
+    "english": "ഇംഗ്ലീഷ്",
+    "tamil": "തമിഴ്",
+    "hindi": "ഹിന്ദി",
+    "malayalam": "മലയാളം"
+  },
+  "navigation": {
+    "dashboard": "ഫാം ഡാഷ്ബോർഡ്",
+    "soilAnalysis": "മണ്ണ് വിശകലനം",
+    "cropRecommendation": "വിള ശുപാർശ",
+    "timeline": "വിള ടൈംലൈൻ",
+    "disease": "രോഗ നിർണയം",
+    "knowledgeCenter": "അറിവ് കേന്ദ്രം",
+    "assistant": "AI സഹായി"
+  },
+  "dashboard": {
+    "welcome": "സ്വാഗതം",
+    "welcomeMessage": "സ്വാഗതം. നിങ്ങളുടെ ഫാം സിസ്റ്റം തയ്യാറാണ്."
+  },
+  "soilAnalysis": {
+    "eyebrow": "മണ്ണ് വിശകലനം",
+    "heroTitle": "മണ്ണ് ഇന്റലിജൻസ് വർക്ക്‌സ്‌പേസ്",
+    "heroDesc": "റിപ്പോർട്ട് അപ്‌ലോഡ് ചെയ്ത് ലളിതമായ നിർദ്ദേശങ്ങൾ നേടുക.",
+    "healthGauge": "മണ്ണ് ആരോഗ്യ സ്കോർ",
+    "healthyBalance": "സമതുലിത നില",
+    "gaugeDesc": "ഈ ഫാമിന് അനുയോജ്യമായ സമതുലനം ലഭ്യമാണ്.",
+    "uploadTitle": "മണ്ണ് റിപ്പോർട്ട് അപ്‌ലോഡ് ചെയ്യുക",
+    "uploadDesc": "AI മണ്ണ് ഡാറ്റ വായിച്ച് നിർദ്ദേശം നൽകും.",
+    "uploadHelper": "ചിത്രം അല്ലെങ്കിൽ PDF പിന്തുണയ്ക്കുന്നു",
+    "startScan": "മണ്ണ് സ്കാൻ തുടങ്ങുക",
+    "processingDetail": "മണ്ണ് ഡാറ്റ പ്രോസസ് ചെയ്യുന്നു...",
+    "explanationEyebrow": "AI വിശദീകരണം",
+    "explanationTitle": "മണ്ണ് ഡാറ്റയുടെ അർത്ഥം",
+    "explanationDesc": "എന്ത് ചെയ്യണമെന്ന് വ്യക്തമായി കാണിക്കുന്നു.",
+    "phZoneTitle": "pH നില",
+    "phZoneDesc": "pH സുരക്ഷിത പരിധിയിലാണ്.",
+    "moistureTitle": "ഈർപ്പം നില",
+    "moistureDesc": "ജലസംഭരണ ശേഷി നല്ലതാണ്.",
+    "phosphorusTitle": "ഫോസ്ഫറസ് നില",
+    "phosphorusDesc": "വിത്തിടുന്നതിന് മുമ്പ് ചെറിയ തിരുത്തൽ വേണം.",
+    "nutrientEyebrow": "പോഷക ഘടകങ്ങൾ",
+    "nutrientTitle": "പോഷക കാർഡുകൾ",
+    "nutrientDesc": "പോഷക നില ലളിതമായി കാണിക്കുന്നു.",
+    "nextActionEyebrow": "അടുത്ത ഘട്ടം",
+    "nextActionTitle": "വിള ശുപാർശയിലേക്ക് നീങ്ങുക",
+    "continueCrop": "വിള ശുപാർശയിലേക്ക് തുടരുക",
+    "nutrients": {
+      "nitrogen": { "label": "നൈട്രജൻ", "desc": "ഇല വളർച്ചയ്ക്ക് സഹായിക്കുന്നു." },
+      "phosphorus": { "label": "ഫോസ്ഫറസ്", "desc": "വേരുകളുടെ ശക്തിക്ക് ആവശ്യമാണ്." },
+      "potassium": { "label": "പൊട്ടാസ്യം", "desc": "വളർച്ചക്കും പ്രതിരോധ ശേഷിക്കും സഹായിക്കുന്നു." }
+    }
+  },
+  "recommendation": {
+    "bestFitCrops": "മികച്ച അനുയോജ്യ വിളകൾ"
+  },
+  "ai": {
+    "thinking": "AI ചിന്തിക്കുന്നു..."
+  }
+}
